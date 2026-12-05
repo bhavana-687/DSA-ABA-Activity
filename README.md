@@ -76,9 +76,18 @@ Time and space complexity of each implemented program will be documented in the 
 
 This activity provided practical experience in implementing and testing various data structures and algorithms using the C programming language.
 
-## 9. Author Details
+## 9. Team Members
 
-**Name:** Bhavana C G  
+This activity is completed and submitted by the following four members:
+
+| Sl. No. | Student Name | USN |
+|---|---|---|
+| 1 | Bhavana C G | 4BD25CS027 |
+| 2 | Bhoomika Basavaraj Muttagi | 4BZ25CS031 |
+| 3 | Ananya S N | 4BZ25CS020 |
+| 4 | Ananya H P | 4BD25CS013 |
+
 **Department:** Computer Science and Engineering  
 **Semester:** III Semester  
+**Section:** A  
 **Institution:** Bapuji Institute of Engineering and Technology, Davangere.
