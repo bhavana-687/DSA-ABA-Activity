@@ -82,10 +82,11 @@ This activity is completed and submitted by the following four members:
 
 | Sl. No. | Student Name | USN |
 |---|---|---|
-| 1 | Bhavana C G | 4BD25CS027 |
-| 2 | Bhoomika Basavaraj Muttagi | 4BZ25CS031 |
-| 3 | Ananya S N | 4BZ25CS020 |
-| 4 | Ananya H P | 4BD25CS013 |
+| 1 | Aaliya Rahman | 4BD25CS001 |
+| 2 | Ananya H P | 4BD25CS013 |
+| 3 | Bhavana C G | 4BD25CS027 |
+| 4 | Ananya S N | 4BZ25CS020 |
+| 5 | Bhoomika Basavaraj Muttagi | 4BZ25CS031 |
 
 **Department:** Computer Science and Engineering  
 **Semester:** III Semester  
