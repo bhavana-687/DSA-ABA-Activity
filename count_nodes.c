@@ -29,7 +29,7 @@ struct Node* createTree() {
 
     return newNode;
 }
-
+//Counts the total number of leaf nodes in the binary tree.
 // Count leaf nodes
 int countLeaf(struct Node* root) {
     if (root == NULL)
