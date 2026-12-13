@@ -1,10 +1,11 @@
 #include <stdio.h>
 
-#define MAX 5
+#define MAX 5//maximum size of the queue
 
 int queue[MAX];
-int front = -1, rear = -1;
+int front = -1, rear = -1;//initially queue is empty
 
+//function to insert element into the queue
 void enqueue(int value)
 {
     if (rear == MAX - 1)
@@ -23,6 +24,7 @@ void enqueue(int value)
     }
 }
 
+//function to delete element from the queue
 void dequeue()
 {
     if (front == -1)
