@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-
+//Structure to represent a node in binary tree
 struct Node {
     int data;
     struct Node *left, *right;
