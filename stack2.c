@@ -4,13 +4,15 @@
 #define MAX 100
 
 char stack[MAX];
-int top = -1;
+int top = -1;//initially stack is empty
 
+//function to insert element into the stack
 void push(char ch)
 {
     stack[++top] = ch;
 }
 
+//function to delete or return element from the stack
 char pop()
 {
     return stack[top--];
